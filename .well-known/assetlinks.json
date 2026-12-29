@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ryxjihad_ctrl.twa",
+        "sha256_cert_fingerprints": ["6E:F1:87:6A:DE:C2:FD:94:1D:D3:C2:06:69:D8:36:53:63:49:1D:14:53:F1:07:4F:4B:F1:9F:CD:A4:D3:93:6C"]
+      }
+    }]
